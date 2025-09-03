@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "165730102809",
+    "project_id": "pomodoro-af18b",
+    "storage_bucket": "pomodoro-af18b.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:165730102809:android:43df585b00135dc5dc0488",
+        "android_client_info": {
+          "package_name": "com.pomodoro88.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBGUxf2r_rTJnqm8NGvvTW0rZYsJ7BGpUU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

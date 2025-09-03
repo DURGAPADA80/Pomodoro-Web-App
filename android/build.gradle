@@ -1,0 +1,48 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = "../build"
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+    project.evaluationDependsOn(":app")
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}
+// buildscript {
+//     repositories {
+//         google()
+//         mavenCentral()
+//     }
+//     dependencies {
+//         classpath 'com.android.tools.build:gradle:8.5'
+//         classpath 'com.google.gms:google-services:4.3.14' // Example version
+//         classpath 'com.gradle:build-scan-plugin:1.16' // Make sure this is correct
+//     }
+// }
+// apply plugin: 'com.gradle.build-scan'
+
+
+// buildScan {
+//     licenseAgreementUrl = 'https://gradle.com/terms-of-service'
+//     licenseAgree = 'yes'
+// }
+
+// allprojects {
+//     repositories {
+//     google()
+//     mavenCentral()
+//     maven { url 'https://plugins.gradle.org/m2/' }
+//  }
+
+// }
+// compileJava {
+//     options.fork = true
+//     options.forkOptions.executable = 'path_to_javac_executable'
+//     options.forkOptions.jvmArgs = ['-source', '8', '-target', '8']
+// }
